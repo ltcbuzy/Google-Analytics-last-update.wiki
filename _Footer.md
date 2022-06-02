@@ -56,3 +56,5 @@
 <p><strong>Conclusion</strong></p>
 <p>Documentation is an important part of any software project. It helps users understand how to use the software, discover features they might not have known about, and even just become more comfortable with how it works. However, writing documentation can be time-consuming and challenging. Fortunately, Read the Docs makes documenting your projects simple and convenient.&nbsp;<a href="https://readthedocs.org/projects/goingbeyond-business-blog/">Read the Docs is a website</a>&nbsp;that allows you to host your project&rsquo;s documentation directly in your source code repository. This simplifies the entire process of writing and distributing documentation so you can spend less time on these maintenance tasks and more time developing new features for your users.</p>
 <p>&nbsp;</p>`
+[New course](http://web.archive.org/web/20220516225541/https://www.seo25.com/)
+[Level up](http://web.archive.org/web/20220529101932/https://www.socialmediacore.com/)
