@@ -51,10 +51,11 @@
 <p><strong>Read The Docs and the Free Software Movement</strong></p>
 <p>The term &ldquo;free software&rdquo; is often misinterpreted as &ldquo;zero cost.&rdquo; In reality, the free software movement has always been about freedom and openness, not price. It&rsquo;s a political movement that seeks to make software open source and accessible to everyone, including people who can&rsquo;t afford to pay for it. That&rsquo;s why Read The Docs is so important. It lets users access high-quality documentation and learn how to use open source projects without having to pay for it. This gives everyone a chance to use these tools and create with them. It&rsquo;s also one way that you can support the free software movement by using open source software and contributing to open source projects.</p>
 <p><strong>&nbsp;</strong></p>
+
 <p><strong>Why you should donate to Read The Docs</strong></p>
 <p>There are many ways you can help support open source projects through documentation. You can start by volunteering time and energy to help create documentation for open source projects. You can also donate to help fund hosting and development costs for Read The Docs. There are many ways you can help support open source projects through documentation. You can start by volunteering time and energy to help create documentation for open source projects. You can also donate to help fund hosting and development costs for Read The Docs.</p>
 <p><strong>Conclusion</strong></p>
 <p>Documentation is an important part of any software project. It helps users understand how to use the software, discover features they might not have known about, and even just become more comfortable with how it works. However, writing documentation can be time-consuming and challenging. Fortunately, Read the Docs makes documenting your projects simple and convenient.&nbsp;<a href="https://readthedocs.org/projects/goingbeyond-business-blog/">Read the Docs is a website</a>&nbsp;that allows you to host your project&rsquo;s documentation directly in your source code repository. This simplifies the entire process of writing and distributing documentation so you can spend less time on these maintenance tasks and more time developing new features for your users.</p>
-<p>&nbsp;</p>`
-[New course](http://web.archive.org/web/20220516225541/https://www.seo25.com/)
-[Level up](http://web.archive.org/web/20220529101932/https://www.socialmediacore.com/)
+<p><a href="http://web.archive.org/web/20220516225541/https://www.seo25.com/">new cource</a></p>
+<p><a href="http://web.archive.org/web/20220529101932/https://www.socialmediacore.com/">level up</a></p>
+<p>&nbsp;</p>
